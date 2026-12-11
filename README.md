@@ -47,21 +47,6 @@
 
 </div>
 
----
-
-<!-- 技術棧 -->
-## 🛠️ 技術棧
-
-<div align="center">
-
-  ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-  ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-  ![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-  ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-  ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-</div>
 
 ---
 
@@ -119,32 +104,6 @@
 
 ---
 
-<!-- GitHub 統計 -->
-## 📊 GitHub 統計
-
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ncchen99&theme=tokyonight" width="100%"/>
-</div>
-
-<div align="center">
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ncchen99&theme=tokyonight" height="180"/>
-  &nbsp;
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=ncchen99&theme=tokyonight" height="180"/>
-  &nbsp;
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/stats?username=ncchen99&theme=tokyonight" height="180"/>
-  &nbsp;
-  <img src="http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=ncchen99&theme=tokyonight&utcOffset=8" height="180"/>
-</div>
-
-<div align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=ncchen99&theme=tokyonight&hide_border=true&border_radius=10&date_format=j%20M%5B%20Y%5D" />
-  </a>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ncchen99&theme=tokyo-night&hide_border=true&radius=8" width="100%"/>
-</div>
 
 <div align="center">
   <picture>
@@ -156,18 +115,3 @@
 
 ---
 
-<!-- Profile 瀏覽計數 -->
-<div align="center">
-
-  ![Profile Views](https://komarev.com/ghpvc/?username=ncchen99&style=for-the-badge&color=58A6FF&label=Profile+Views)
-
-  <br/>
-
-  **如果你覺得我的專案還不錯，歡迎給個 ⭐ 星星！**
-
-</div>
-
-<!-- 底部波浪 -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=13,17,18&height=100&section=footer" width="100%"/>
-</div>
